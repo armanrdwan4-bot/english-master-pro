@@ -1,0 +1,15 @@
+{
+  "appName": "English Master Pro",
+  "packageName": "com.aistudio.englishmasterpro.pashkx",
+  "versionName": "1.0",
+  "versionCode": 1,
+  "minAndroid": "Android 7.0 (API 24)",
+  "targetAndroid": "Android 17 (API 37)",
+  "apkFileName": "english-master-pro-v1.0.apk",
+  "apkDownloadPath": "./downloads/english-master-pro-v1.0.apk",
+  "releaseApkReady": false,
+  "apkSizeBytes": null,
+  "apkSizeLabel": "Pending signed release build",
+  "sha256": null,
+  "updatedAt": null
+}
